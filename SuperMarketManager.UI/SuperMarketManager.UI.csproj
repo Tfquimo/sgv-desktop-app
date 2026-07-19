@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>..\icone_ecv1.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SuperMarketManager.Application\SuperMarketManager.Application.csproj" />
+    <ProjectReference Include="..\SuperMarketManager.Infrastructure\SuperMarketManager.Infrastructure.csproj" />
+    <ProjectReference Include="..\SuperMarketManager.Domain\SuperMarketManager.Domain.csproj" />
+    <ProjectReference Include="..\SuperMarketManager.Shared\SuperMarketManager.Shared.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\logo_ecv.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\logo_ecv.png</Link>
+    </Content>
+    <Content Include="Resources\w.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\w.png</Link>
+    </Content>
+    <Content Include="Resources\dinheiro.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\dinheiro.png</Link>
+    </Content>
+    <Content Include="Resources\cartao.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\cartao.png</Link>
+    </Content>
+    <Content Include="Resources\mpesa_icon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\mpesa_icon.png</Link>
+    </Content>
+    <Content Include="Resources\emola_icon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\emola_icon.png</Link>
+    </Content>
+    <Content Include="Resources\cartao_icon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Resources\cartao_icon.png</Link>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Copia a base de dados e o schema para a pasta de output do build -->
+    <Content Include="..\database.sqlite">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>database.sqlite</Link>
+    </Content>
+    <Content Include="..\database_schema.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>database_schema.sql</Link>
+    </Content>
+  </ItemGroup>
+</Project>
+

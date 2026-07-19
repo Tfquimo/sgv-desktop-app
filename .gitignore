@@ -1,0 +1,29 @@
+# Visual Studio e ficheiros locais
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ficheiros do banco de dados SQLite local
+*.sqlite
+*.db
+*.db3
+database.sqlite
+
+# Build e Publishes
+PublishOutput/
+PublishOutput_Corrigido/
+Installer/
+
+# Pastas de outras linguagens e scripts
+dashboard-web/
+web-dashboard/
+node_modules/
+
+# Executáveis soltos e ficheiros temporários
+*.exe
+*.log
+*.vsidx
